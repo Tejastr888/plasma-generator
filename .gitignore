@@ -1,0 +1,14 @@
+# Binaries
+main
+plasmaParallel
+*.o
+*.out
+
+# Output files
+*.ppm
+*.mp4
+output-*
+
+# Editor/OS files
+.vscode/
+*~
